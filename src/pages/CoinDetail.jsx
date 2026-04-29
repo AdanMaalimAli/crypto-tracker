@@ -56,19 +56,19 @@ function CoinDetail() {
             <div className="space-y-4">
               <div className="flex justify-between border-b border-slate-700 pb-2">
                 <span className="text-slate-400">Current Price</span>
-                <span className="font-mono">${coin.market_data?.current_price?.usd?.toLocaleString()}</span>
+                <span className="font-mono">${coin.market_data?.current_price?.usd?.toLocaleString() ?? 'N/A'}</span>
               </div>
               <div className="flex justify-between border-b border-slate-700 pb-2">
                 <span className="text-slate-400">24h High</span>
-                <span className="text-green-400 font-mono">${coin.market_data?.high_24h?.usd?.toLocaleString()}</span>
+                <span className="text-green-400 font-mono">${coin.market_data?.high_24h?.usd?.toLocaleString() ?? 'N/A'}</span>
               </div>
               <div className="flex justify-between border-b border-slate-700 pb-2">
                 <span className="text-slate-400">24h Low</span>
-                <span className="text-red-400 font-mono">${coin.market_data?.low_24h?.usd?.toLocaleString()}</span>
+                <span className="text-red-400 font-mono">${coin.market_data?.low_24h?.usd?.toLocaleString() ?? 'N/A'}</span>
               </div>
               <div className="flex justify-between border-b border-slate-700 pb-2">
                 <span className="text-slate-400">Market Cap</span>
-                <span className="font-mono">${coin.market_data?.market_cap?.usd?.toLocaleString()}</span>
+                <span className="font-mono">${coin.market_data?.market_cap?.usd?.toLocaleString() ?? 'N/A'}</span>
               </div>
             </div>
           </div>

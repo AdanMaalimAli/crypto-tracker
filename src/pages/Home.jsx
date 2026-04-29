@@ -102,7 +102,7 @@ function Home() {
                     </Link>
                   </td>
                   <td className="px-6 py-4 text-right font-mono">
-                    ${coin.current_price.toLocaleString(undefined, { minimumFractionDigits: 2 })}
+                    ${coin.current_price?.toLocaleString(undefined, { minimumFractionDigits: 2 }) ?? '0.00'}
                   </td>
                   <td className={`px-6 py-4 text-right font-medium ${coin.price_change_percentage_24h >= 0 ? 'text-green-400' : 'text-red-400'}`}>
                     {coin.price_change_percentage_24h?.toFixed(2)}%

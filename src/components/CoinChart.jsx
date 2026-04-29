@@ -93,14 +93,14 @@ const CoinChart = ({ coinId }) => {
                 fontSize={12}
                 tickLine={false}
                 axisLine={false}
-                tickFormatter={(value) => `$${value.toLocaleString()}`}
+                tickFormatter={(value) => `$${value?.toLocaleString() ?? '0'}`}
                 domain={['auto', 'auto']}
                 width={80}
               />
               <Tooltip 
                 contentStyle={{ backgroundColor: '#1e293b', borderColor: '#334155', borderRadius: '0.5rem', color: '#f8fafc' }}
                 itemStyle={{ color: '#60a5fa' }}
-                formatter={(value) => [`$${value.toLocaleString(undefined, { minimumFractionDigits: 2 })}`, 'Price']}
+                formatter={(value) => [`$${value?.toLocaleString(undefined, { minimumFractionDigits: 2 }) ?? '0.00'}`, 'Price']}
                 labelStyle={{ color: '#94a3b8', marginBottom: '0.25rem' }}
               />
               <Area 
